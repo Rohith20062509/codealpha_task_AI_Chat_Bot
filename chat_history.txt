@@ -1,0 +1,12 @@
+User: hi
+Bot: Hi there!
+
+User: java
+Bot: Java is an Object Oriented Programming language.
+
+User: gello
+Bot: Sorry, I don't understand.
+
+User: hi
+Bot: Hi there!
+
